@@ -1,0 +1,12 @@
+:root {
+  --primary-color: #34483c; /* couleur pieds de page et bouton*/
+  --text-color: #24231f; /* couleur titres && texte principaux  */
+  --text-secondary: #77736b; /* couleur texte secondaire */
+  --background-color: #f8f6f1; /* couleur de fond */
+  --background-secondary: #ede8de; /* couleur de fond secondaire */
+  --accent-color: #f2e9e4; /* accent et details */
+  --line-color: #e7e2d9; /* couleur des lignes */
+  --white: #ffffff; /* couleur blanche */
+
+  --font: "DM Sans", sans-serif;
+}
