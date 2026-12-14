@@ -9,4 +9,83 @@
   --white: #ffffff; /* couleur blanche */
 
   --font: "DM Sans", sans-serif;
+
+  --max-w: 1024px;
+  --spacing: 14px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+}
+
+.band {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: var(--spacing);
+  text-align: center;
+}
+
+.band p {
+  font-size: calc(var(--spacing) - 2px);
+}
+
+.navbar {
+  /* max-width: var(--max-w); */
+  background-color: var(--background-color);
+  padding: calc(2 * var(--spacing));
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+.logo span {
+  font-size: 10px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+}
+
+.menu-items {
+  list-style: none;
+  display: flex;
+  gap: var(--spacing);
+}
+
+.link {
+  text-decoration: none;
+  font-size: var(--spacing);
+  color: var(--text-color);
+}
+
+.menu-items li a {
+  text-decoration: none;
+  color: var(--text-color);
+  transition: ease-in 300ms;
+}
+
+.menu-items li a:hover {
+  color: var(--text-secondary);
+}
+
+.tools {
+  display: flex;
+  gap: var(--spacing);
 }
