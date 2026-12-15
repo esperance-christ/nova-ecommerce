@@ -2,6 +2,7 @@
   --primary-color: #34483c; /* couleur pieds de page et bouton*/
   --text-color: #24231f; /* couleur titres && texte principaux  */
   --text-secondary: #77736b; /* couleur texte secondaire */
+  --text-accent: #C77B52; /* couleur texte secondaire */
   --background-color: #f8f6f1; /* couleur de fond */
   --background-secondary: #ede8de; /* couleur de fond secondaire */
   --accent-color: #f2e9e4; /* accent et details */
@@ -22,6 +23,7 @@
 
 body {
   font-family: var(--font);
+  background-color: var(--background-color);
 }
 
 .band {
@@ -88,4 +90,116 @@ body {
 .tools {
   display: flex;
   gap: var(--spacing);
+}
+
+.contenaire {
+  padding: var(--spacing);
+}
+
+.hero {
+  background-image: url(../public/banner.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  max-height: 90dvh;
+  height: 640px;
+
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  padding: var(--spacing);
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing);
+  margin: 20em
+}
+
+.hero-content .promo {
+  font-size: 18px;
+  color: var(--text-accent);
+}
+
+.hero-content .title {
+  font-size: 52px;
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.hero-content span {
+  font-size: var(--spacing);
+}
+
+.hero-content .cta {
+  display: block;
+  background-color: var(--primary-color);
+  width: fit-content;
+  color: var(--white);
+  padding: 20px;
+  margin: var(--spacing) 0;
+  border: none;
+  border-radius: 4px;
+}
+
+.band-pub {
+  background-color: var(--background-color);
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;  
+}
+
+.band-pub ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.section-subtitle {
+  color: var(--text-accent);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  color: var(--text-color);
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.section-description {
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing);
+  margin: var(--spacing) 0;
+}
+
+.card {
+  background-color: var(--background-secondary);
+  height: 240px;
+  padding: var(--spacing);
+  position: relative;
+}
+
+.card-content {
+  position: absolute;
+  text-transform: uppercase;
+  bottom: var(--spacing);
+  left: var(--spacing);
+  color: var(--text-secondary);
+}
+
+.card-content p {
+  font-size: 18px;
+  color: var(--text-color);
+  font-weight: 600;
 }
