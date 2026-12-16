@@ -1,0 +1,247 @@
+@media screen and (max-width: 1024px) {
+
+    .navbar {
+        padding: 20px 25px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .menu-items {
+        gap: 16px;
+    }
+
+    .tools {
+        gap: 12px;
+    }
+
+    .container {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .hero {
+        min-height: 550px;
+        height: 75vh;
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .shoes {
+        gap: 30px;
+    }
+
+    .shoes-content {
+        height: 480px;
+    }
+
+    .newsletter-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .newsletter {
+        max-width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .band {
+        padding: 10px;
+    }
+
+    .band p {
+        font-size: 10px;
+    }
+
+    .navbar {
+        padding: 18px 20px;
+        justify-content: space-between;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding-bottom: 5px;
+    }
+
+    .menu-items {
+        gap: 20px;
+        white-space: nowrap;
+    }
+
+    .menu-items .link {
+        font-size: 12px;
+    }
+
+    .tools {
+        gap: 12px;
+    }
+
+    .tools .link {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 550px;
+        height: 75vh;
+        background-position: center;
+    }
+
+    .hero-content {
+        margin-left: 0;
+        padding: 25px;
+        max-width: 100%;
+    }
+
+    .hero-content .title {
+        font-size: 38px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .band-pub {
+        padding: 25px 15px;
+    }
+
+    .band-pub ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .band-pub li {
+        font-size: 10px;
+    }
+
+    .section {
+        padding-top: 55px;
+        padding-bottom: 25px;
+    }
+
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .card {
+        min-height: 220px;
+    }
+
+    .product-bar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .product-container {
+        gap: 20px 12px;
+    }
+
+    .product-name {
+        font-size: 12px;
+    }
+
+    .product-category {
+        font-size: 10px;
+    }
+
+    .product-price {
+        font-size: 12px;
+    }
+
+    .shoes {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .shoes-content {
+        height: 400px;
+    }
+
+    .shoes-text {
+        max-width: 100%;
+    }
+
+    .newsletter-section {
+        padding-top: 40px;
+        padding-bottom: 40px;
+        gap: 25px;
+    }
+
+    .newsletter-content .section-title {
+        font-size: 26px;
+    }
+
+    footer {
+        padding: 40px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 35px;
+    }
+
+    .footer-menu {
+        justify-content: flex-start;
+    }
+
+    footer .menu-items {
+        justify-content: flex-start;
+        gap: 15px 20px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .hero {
+        min-height: 500px;
+        height: 70vh;
+    }
+
+    .hero-content .title {
+        font-size: 34px;
+    }
+
+    .hero-content .promo {
+        font-size: 11px;
+    }
+
+    .tools .link {
+        font-size: 10px;
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 10px;
+    }
+
+    .product-image {
+        aspect-ratio: 3 / 4;
+    }
+
+    .shoes-content {
+        height: 320px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-form input,
+    .newsletter-form .cta {
+        width: 100%;
+    }
+
+}

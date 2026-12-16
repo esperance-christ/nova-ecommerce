@@ -1,197 +1,266 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NOVA | Ecommerce : Vente de Vêtement</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <meta
+      name="description"
+      content="NOVA — Des pièces intemporelles et des objets soigneusement sélectionnés pour le quotidien."
+    />
+    <title>NOVA | E-commerce – Vente de vêtements</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css"
   </head>
+
   <body>
-    <!-- En tête -->
+    <!-- Announcement bar -->
     <div class="band">
       <p>LIVRAISON OFFERTE DÈS 150 € · DÉCOUVREZ LA NOUVELLE COLLECTION</p>
     </div>
 
-    <!-- Barre de navigation -->
-    <nav class="navbar">
-      <div class="logo">
+    <!-- Navigation -->
+    <nav class="navbar" aria-label="Navigation principale">
+      <a href="#" class="logo">
         <p class="logo-text">NOVA</p>
         <span>Des objets pour le quotidien</span>
-      </div>
+      </a>
+
       <div class="menu">
         <ul class="menu-items">
-          <li><a class="link" href="#">Nouveautés</a></li>
-          <li><a class="link" href="#">Femmes</a></li>
-          <li><a class="link" href="#">Hommes</a></li>
-          <li><a class="link" href="#">Objets</a></li>
-          <li><a class="link" href="#">Journals</a></li>
+          <li><a class="link" href="#products">Nouveautés</a></li>
+          <li><a class="link" href="#categories">Femmes</a></li>
+          <li><a class="link" href="#categories">Hommes</a></li>
+          <li><a class="link" href="#categories">Objets</a></li>
+          <li><a class="link" href="#philosophy">Journals</a></li>
         </ul>
       </div>
+
       <div class="tools">
         <a class="link" href="#">Rechercher</a>
         <a class="link" href="#">Compte</a>
-        <a class="link" href="#"><strong>Panier (2)</strong> </a>
+        <a class="link" href="#"><strong>Panier (2)</strong></a>
       </div>
     </nav>
 
-    <!-- banniere -->
-    <header class="hero">
-      <div class="hero-content">
-        <p class="promo">DU NOUVEAU POUR 2027</p>
-        <h2 class="title">Une nouvelle maniere de s’affirmer</h2>
-        <span
-          >Des Pieces uniques, une touche de modernité, une touche
-          d’elegance</span
-        >
-        <a class="cta">Explorer la collection</a>
-      </div>
-    </header>
+    <main>
+      <!-- Hero -->
+      <header class="hero">
+        <div class="hero-content">
+          <p class="promo">DU NOUVEAU POUR 2027</p>
 
-    <!-- bande pub -->
-    <div class="band-pub">
-      <ul>
-        <li>MATIÈRES SOIGNEUSEMENT CHOISIES</li>
-        <li>FAIT POUR DURER</li>
-        <li>EXPÉDITION RESPONSABLE</li>
-        <li>RETOUR SOUS 30 JOURS</li>
-      </ul>
-    </div>
+          <h1 class="title">Une nouvelle manière de s'affirmer</h1>
 
-    <!-- Les pieces -->
-    <div class="contenaire">
-      <div>
-        <span class="section-subtitle">Pensée pour le quotidien</span>
-        <h2 class="section-title">Les essentiels de tous les jours.</h2>
-        <span class="section-description"
-          >Des pièces intemporelles, à porter saison après saison..</span
-        >
-      </div>
+          <p class="hero-description">
+            Des pièces uniques, une touche de modernité, une touche d'élégance.
+          </p>
 
-      <div class="card-container">
-        <div class="card">
-          <div class="card-content">
-            <span>01/ Vêtement</span>
-            <p>Le style au quotidien →</p>
+          <a href="#products" class="cta"> Explorer la collection </a>
+        </div>
+      </header>
+
+      <!-- Bandeau informatif -->
+      <section class="band-pub" aria-label="Nos engagements">
+        <ul>
+          <li>MATIÈRES SOIGNEUSEMENT CHOISIES</li>
+          <li>FAIT POUR DURER</li>
+          <li>EXPÉDITION RESPONSABLE</li>
+          <li>RETOUR SOUS 30 JOURS</li>
+        </ul>
+      </section>
+
+      <!-- Catégories -->
+      <section class="container section" id="categories">
+        <div class="section-header">
+          <span class="section-subtitle"> Pensée pour le quotidien </span>
+
+          <h2 class="section-title">Les essentiels de tous les jours.</h2>
+
+          <p class="section-description">
+            Des pièces intemporelles, à porter saison après saison.
+          </p>
+        </div>
+
+        <div class="card-container">
+          <a href="#" class="card">
+            <div class="card-content">
+              <span>01 / Vêtement</span>
+              <p>Le style au quotidien →</p>
+            </div>
+          </a>
+
+          <a href="#" class="card">
+            <div class="card-content">
+              <span>02 / Accessoires</span>
+              <p>La touche qui change tout →</p>
+            </div>
+          </a>
+
+          <a href="#" class="card">
+            <div class="card-content">
+              <span>03 / Objets</span>
+              <p>Vivre avec intention →</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Produits -->
+      <section class="container section" id="products">
+        <div class="section-header">
+          <span class="section-subtitle"> Sélection du moment </span>
+
+          <div class="product-bar">
+            <h2 class="section-title">Nos coups de cœur</h2>
+
+            <a href="#" class="link"> VOIR TOUS LES PRODUITS → </a>
           </div>
         </div>
-        <div class="card">
-          <div class="card-content">
-            <span>02/ Accessoires</span>
-            <p>La touche qui change tout →</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="card-content">
-            <span>03/ Objets</span>
-            <p>Vivre avec intention →</p>
-          </div>
-        </div>
-      </div>
-    </div>
 
-    <!-- section produit -->
-    <div class="contenaire">
-      <div>
-        <span class="section-subtitle">Sélection du moment</span>
-        <div class="product-bar">
-          <h2 class="section-title">Nos coups de cœur</h2>
-          <a class="link" href="#">VOIR TOUS LES PRODUITS →</a>
+        <div class="product-container">
+          <article class="product-card">
+            <a href="#" class="product-image">
+              <img
+                src="./public/bag.png"
+                alt="Le cabas essentiel"
+                loading="lazy"
+              />
+            </a>
+
+            <div class="product-info">
+              <h3 class="product-name">Le cabas essentiel</h3>
+              <p class="product-category">Cuir souple · Accessoires</p>
+              <p class="product-price">148 €</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="#" class="product-image">
+              <img
+                src="./public/bag.png"
+                alt="Sac de collection NOVA"
+                loading="lazy"
+              />
+            </a>
+
+            <div class="product-info">
+              <h3 class="product-name">Le cabas essentiel</h3>
+              <p class="product-category">Cuir souple · Accessoires</p>
+              <p class="product-price">148 €</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="#" class="product-image">
+              <img
+                src="./public/bag.png"
+                alt="Accessoire de collection NOVA"
+                loading="lazy"
+              />
+            </a>
+
+            <div class="product-info">
+              <h3 class="product-name">Le cabas essentiel</h3>
+              <p class="product-category">Cuir souple · Accessoires</p>
+              <p class="product-price">148 €</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="#" class="product-image">
+              <img
+                src="./public/bag.png"
+                alt="Collection d'accessoires NOVA"
+                loading="lazy"
+              />
+            </a>
+
+            <div class="product-info">
+              <h3 class="product-name">Le cabas essentiel</h3>
+              <p class="product-category">Cuir souple · Accessoires</p>
+              <p class="product-price">148 €</p>
+            </div>
+          </article>
         </div>
-      </div>
+      </section>
 
-      <div class="product-container">
-        <div class="product-card">
-          <div class="product-image"></div>
-          <div class="product-info">
-            <p class="product-name">Le cabas essentiel</p>
-            <p class="product-name">Cuir souple · Accessoires</p>
-            <p class="product-price">148 €</p>
-          </div>
+      <!-- Philosophie NOVA -->
+      <section class="container section shoes" id="philosophy">
+        <div class="shoes-content">
+          <img
+            src="./public/shoes.png"
+            alt="Sélection de chaussures NOVA"
+            loading="lazy"
+          />
         </div>
-        <div class="product-card">
-          <div class="product-image"></div>
-          <div class="product-info">
-            <p class="product-name">Le cabas essentiel</p>
-            <p class="product-name">Cuir souple · Accessoires</p>
-            <p class="product-price">148 €</p>
-          </div>
+
+        <div class="shoes-text">
+          <span class="section-subtitle"> L'esprit NOVA </span>
+
+          <h2 class="section-title">Moins, mais mieux.</h2>
+
+          <p class="section-description">
+            Nous croyons qu'il vaut mieux choisir moins d'objets, les choisir
+            avec soin et les garder longtemps. Chaque pièce est sélectionnée
+            pour sa matière, son utilité et son caractère intemporel.
+          </p>
+
+          <a href="#" class="link"> DÉCOUVRIR NOTRE PHILOSOPHIE → </a>
         </div>
-        <div class="product-card">
-          <div class="product-image"></div>
-          <div class="product-info">
-            <p class="product-name">Le cabas essentiel</p>
-            <p class="product-name">Cuir souple · Accessoires</p>
-            <p class="product-price">148 €</p>
-          </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="container newsletter-section">
+        <div class="newsletter-content">
+          <span class="section-subtitle"> LA LETTRE NOVA </span>
+          <h2 class="section-title">De belles choses, de temps en temps.</h2>
+          <p class="section-description">
+            Nouveautés, inspirations et 10 % de remise sur votre première
+            commande.
+          </p>
         </div>
-        <div class="product-card">
-          <div class="product-image"></div>
-          <div class="product-info">
-            <p class="product-name">Le cabas essentiel</p>
-            <p class="product-name">Cuir souple · Accessoires</p>
-            <p class="product-price">148 €</p>
-          </div>
+
+        <div class="newsletter">
+          <form class="newsletter-form">
+            <input
+              type="email"
+              name="email"
+              placeholder="Votre adresse e-mail"
+              aria-label="Votre adresse e-mail"
+              required
+            />
+
+            <button class="cta" type="submit">S'inscrire</button>
+          </form>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
 
-    <div class="contenaire shoes">
-      <div class="shoes-content">
-        <img src="./public/shoes.png" alt="shoes" />
-      </div>
-      <div>
-        <span class="section-subtitle">L’esprit NOVA</span>
-        <h2 class="section-title">Moins, mais mieux..</h2>
-        <p class="section-description">
-          Nous croyons qu’il vaut mieux choisir moins d’objets, les choisir avec
-          soin et les garder longtemps. Chaque pièce est sélectionnée pour sa
-          matière, son utilité et son caractère intemporel.
-        </p>
-
-        <a href="#" class="link">DÉCOUVRIR NOTRE PHILOSOPHIE →</a>
-      </div>
-    </div>
-
-    <div class="contenaire newsletter-section">
-      <div>
-        <span class="section-subtitle">LA LETTRE NOVA</span>
-        <h2 class="section-title">De belles choses, de temps en temps.</h2>
-        <span class="section-description">
-          Nouveautés, inspirations et 10 % de remise sur votre première
-          commande.
-        </span>
-      </div>
-
-      <div class="newsletter">
-        <form class="newsletter-form">
-          <input type="email" placeholder="Votre adresse e-mail" />
-          <button class="cta" type="submit">Subscribe</button>
-        </form>
-      </div>
-    </div>
-
+    <!-- Footer -->
     <footer>
-      <div class="logo">
-        <p class="logo-text">NOVA</p>
-        <span>Des objets pour le quotidien</span><br>
-        <span>© 2026 NOVA STUDIO</span>
+      <div class="footer-logo">
+        <a href="#" class="logo">
+          <p class="logo-text">NOVA</p>
+          <span>Des objets pour le quotidien</span>
+        </a>
+
+        <p class="copyright">© 2026 NOVA STUDIO</p>
       </div>
 
-      <div class="footer-menu">
+      <nav class="footer-menu" aria-label="Navigation secondaire">
         <ul class="menu-items">
           <li><a class="link" href="#">Boutique</a></li>
-          <li><a class="link" href="#">A Propos</a></li>
+          <li><a class="link" href="#">À propos</a></li>
           <li><a class="link" href="#">Livraisons</a></li>
           <li><a class="link" href="#">Contact</a></li>
           <li><a class="link" href="#">Instagram</a></li>
         </ul>
-      </div>
+      </nav>
     </footer>
   </body>
 </html>
